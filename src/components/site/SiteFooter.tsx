@@ -49,11 +49,23 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-2 px-6 py-6 text-xs text-primary-foreground/60 md:flex-row md:items-center">
+        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-3 px-6 py-6 text-xs text-primary-foreground/60 md:flex-row md:items-center">
           <p>© {new Date().getFullYear()} RBC Partners. All rights reserved.</p>
           <p className="tracking-wider uppercase">Advisory · Consulting · Solutions</p>
+          <p>
+            Powered by{" "}
+            <a
+              href="https://qreva.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-gold hover:text-gold-soft"
+            >
+              Qreva
+            </a>
+          </p>
         </div>
       </div>
+
     </footer>
   );
 }
