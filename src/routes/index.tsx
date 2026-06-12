@@ -25,63 +25,55 @@ function Home() {
           className="absolute inset-0 opacity-[0.08]"
           style={{
             backgroundImage:
-              "radial-gradient(circle at 20% 20%, var(--navy) 0, transparent 40%), radial-gradient(circle at 80% 60%, var(--gold) 0, transparent 45%)",
+              "radial-gradient(circle at 50% 0%, var(--navy) 0, transparent 45%), radial-gradient(circle at 50% 100%, var(--gold) 0, transparent 45%)",
           }}
           aria-hidden
         />
-        <div className="relative mx-auto max-w-6xl px-6 pb-24 pt-20 md:pb-32 md:pt-28">
-          <div className="grid items-center gap-12 md:grid-cols-[1.15fr_0.85fr]">
-            <div>
-              <Eyebrow>Advisory · Consulting · Solutions</Eyebrow>
-              <h1 className="text-5xl leading-[1.05] text-navy md:text-6xl lg:text-7xl">
-                Building financial systems that strengthen{" "}
-                <span className="italic text-navy/90">governance</span>, improve{" "}
-                <span className="italic text-navy/90">performance</span>, and support{" "}
-                <span className="italic text-navy/90">growth</span>.
-              </h1>
-              <p className="mt-7 max-w-xl text-base leading-relaxed text-muted-foreground md:text-lg">
-                RBC Partners is a professional advisory and consulting firm that helps
-                organizations establish robust financial management frameworks, strengthen
-                internal controls, and optimize business processes. We combine deep accounting
-                expertise with practical implementation experience to design systems that
-                support informed decision-making, regulatory compliance, and sustainable growth.
-              </p>
-              <div className="mt-9 flex flex-wrap gap-3">
-                <Link
-                  to="/contact"
-                  className="inline-flex items-center gap-2 rounded-sm bg-navy px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-navy-deep"
-                >
-                  Schedule a Consultation <ArrowRight size={16} />
-                </Link>
-                <Link
-                  to="/services"
-                  className="inline-flex items-center gap-2 rounded-sm border border-navy/20 px-6 py-3 text-sm font-medium text-navy transition-colors hover:border-gold hover:text-navy"
-                >
-                  Explore Our Services
-                </Link>
-              </div>
-            </div>
-
-            <div className="hidden md:block">
-              <div className="relative">
-                <div className="absolute -left-6 -top-6 h-24 w-24 border-l-2 border-t-2 border-gold" />
-                <div className="absolute -bottom-6 -right-6 h-24 w-24 border-b-2 border-r-2 border-gold" />
-                <div className="bg-navy p-10 text-primary-foreground">
-                  <p className="font-display text-2xl leading-snug">
-                    "Sound financial management is the foundation of every successful organization."
-                  </p>
-                  <div className="mt-8 flex items-center gap-3">
-                    <span className="h-px w-10 bg-gold" />
-                    <span className="text-xs uppercase tracking-[0.22em] text-gold">
-                      The RBC Principle
-                    </span>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <div className="relative mx-auto max-w-5xl px-6 pb-24 pt-20 text-center md:pb-32 md:pt-28">
+          <div className="flex justify-center">
+            <Eyebrow>Advisory · Consulting · Solutions</Eyebrow>
+          </div>
+          <h1 className="mx-auto max-w-4xl text-5xl leading-[1.05] text-navy md:text-6xl lg:text-7xl">
+            Building financial systems that strengthen{" "}
+            <span className="italic text-navy/90">governance</span>, improve{" "}
+            <span className="italic text-navy/90">performance</span>, and support{" "}
+            <span className="italic text-navy/90">growth</span>.
+          </h1>
+          <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-muted-foreground md:text-lg">
+            RBC Partners is a professional advisory and consulting firm that helps organizations
+            establish robust financial management frameworks, strengthen internal controls, and
+            optimize business processes. We combine deep accounting expertise with practical
+            implementation experience to design systems that support informed decision-making,
+            regulatory compliance, and sustainable growth.
+          </p>
+          <div className="mt-9 flex flex-wrap justify-center gap-3">
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-2 rounded-sm bg-navy px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-navy-deep"
+            >
+              Schedule a Consultation <ArrowRight size={16} />
+            </Link>
+            <Link
+              to="/services"
+              className="inline-flex items-center gap-2 rounded-sm border border-navy/20 px-6 py-3 text-sm font-medium text-navy transition-colors hover:border-gold hover:text-navy"
+            >
+              Explore Our Services
+            </Link>
+          </div>
+          <div className="mt-12 flex justify-center">
+            <a
+              href="https://qreva.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-3 border border-border bg-card/60 px-4 py-2 text-xs uppercase tracking-[0.18em] text-navy/70 transition-colors hover:border-gold hover:text-navy"
+            >
+              <span className="h-1.5 w-1.5 rotate-45 bg-gold" />
+              In partnership with <span className="font-semibold text-navy">Qreva</span>
+            </a>
           </div>
         </div>
       </section>
+
 
       {/* TRUST BAR */}
       <section className="border-b border-border/60 bg-stone/50">
