@@ -1,7 +1,8 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo from "@/assets/rbc-logo.png.asset.json";
+// import logo from "@/assets/RBC.png";
+import logo from "@/assets/rbc-logo.png";
 
 const nav = [
   { to: "/about", label: "About" },
@@ -18,7 +19,7 @@ export function SiteHeader() {
     <header className="sticky top-0 z-40 border-b border-border/60 bg-ivory/85 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-8 px-6 py-4">
         <Link to="/" className="flex items-center gap-3">
-          <img src={logo.url} alt="RBC Partners" className="h-10 w-auto md:h-11" />
+          <img src={logo} alt="RBC Partners" className="h-10 w-auto md:h-11" />
         </Link>
 
         <nav className="hidden items-center gap-9 md:flex">

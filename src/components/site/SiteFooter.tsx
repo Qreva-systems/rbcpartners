@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import logo from "@/assets/rbc-logo.png.asset.json";
+import logo from "@/assets/rbc-logo.png";
 
 export function SiteFooter() {
   return (
@@ -7,9 +7,9 @@ export function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-12 px-6 py-16 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
           <img
-            src={logo.url}
+            src={logo}
             alt="RBC Partners"
-            className="h-12 w-auto brightness-0 invert"
+            className="h-12 w-auto invert"
           />
           <p className="mt-5 max-w-md text-sm leading-relaxed text-primary-foreground/75">
             RBC Partners is a professional advisory and consulting firm specializing in
