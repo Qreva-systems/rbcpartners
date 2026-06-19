@@ -6,8 +6,8 @@ import { Mail, Phone, MapPin, ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact RBC Partners — Schedule a Consultation" },
-      { name: "description", content: "Book a consultation with RBC Partners to discuss financial systems, internal controls, reporting, or business transformation." },
+      { title: "Contact RBC Partners — Start a Registration" },
+      { name: "description", content: "Start a registration with RBC Partners to discuss financial systems, internal controls, reporting, or business transformation." },
       { property: "og:title", content: "Contact RBC Partners" },
       { property: "og:description", content: "Let's build stronger financial foundations together. Reach our advisory team." },
     ],
@@ -70,7 +70,7 @@ function Contact() {
               <h2 className="font-display text-3xl text-navy">Thank you.</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
                 A member of our advisory team will be in touch within one business day to
-                schedule your consultation.
+                process your registration.
               </p>
             </div>
           ) : (
@@ -81,7 +81,7 @@ function Contact() {
               }}
               className="space-y-5"
             >
-              <h2 className="font-display text-2xl text-navy">Book a Consultation</h2>
+              <h2 className="font-display text-2xl text-navy">Start Registration</h2>
               <div className="grid gap-5 sm:grid-cols-2">
                 <Field label="Full name" name="name" required />
                 <Field label="Organization" name="org" />

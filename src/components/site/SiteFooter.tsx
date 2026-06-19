@@ -27,6 +27,7 @@ export function SiteFooter() {
             <li><Link to="/services" className="text-primary-foreground/80 hover:text-gold">Services</Link></li>
             <li><Link to="/approach" className="text-primary-foreground/80 hover:text-gold">Our Approach</Link></li>
             <li><Link to="/industries" className="text-primary-foreground/80 hover:text-gold">Industries</Link></li>
+            <li><Link to="/registrations" className="text-primary-foreground/80 hover:text-gold">Registrations Portal</Link></li>
             <li><Link to="/contact" className="text-primary-foreground/80 hover:text-gold">Contact</Link></li>
             <li><Link to="/privacy" className="text-primary-foreground/80 hover:text-gold">Privacy Policy</Link></li>
           </ul>
@@ -40,8 +41,8 @@ export function SiteFooter() {
             <li>info@rbcpartners.com</li>
             <li>Mon – Fri, 9:00 – 17:00</li>
             <li>
-              <Link to="/contact" className="inline-flex items-center gap-2 text-gold hover:text-gold-soft">
-                Book a Consultation →
+              <Link to="/registrations" className="inline-flex items-center gap-2 text-gold hover:text-gold-soft">
+                Start Registration →
               </Link>
             </li>
           </ul>
