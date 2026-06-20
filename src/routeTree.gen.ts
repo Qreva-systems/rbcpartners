@@ -10,9 +10,12 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as ServicesRouteImport } from './routes/services'
+import { Route as RegistrationsRouteImport } from './routes/registrations'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as IndustriesRouteImport } from './routes/industries'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CompanyRegistrationRouteImport } from './routes/company-registration'
+import { Route as BusinessRegistrationRouteImport } from './routes/business-registration'
 import { Route as ApproachRouteImport } from './routes/approach'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
@@ -20,6 +23,11 @@ import { Route as IndexRouteImport } from './routes/index'
 const ServicesRoute = ServicesRouteImport.update({
   id: '/services',
   path: '/services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RegistrationsRoute = RegistrationsRouteImport.update({
+  id: '/registrations',
+  path: '/registrations',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyRoute = PrivacyRouteImport.update({
@@ -35,6 +43,16 @@ const IndustriesRoute = IndustriesRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CompanyRegistrationRoute = CompanyRegistrationRouteImport.update({
+  id: '/company-registration',
+  path: '/company-registration',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BusinessRegistrationRoute = BusinessRegistrationRouteImport.update({
+  id: '/business-registration',
+  path: '/business-registration',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApproachRoute = ApproachRouteImport.update({
@@ -57,18 +75,24 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/approach': typeof ApproachRoute
+  '/business-registration': typeof BusinessRegistrationRoute
+  '/company-registration': typeof CompanyRegistrationRoute
   '/contact': typeof ContactRoute
   '/industries': typeof IndustriesRoute
   '/privacy': typeof PrivacyRoute
+  '/registrations': typeof RegistrationsRoute
   '/services': typeof ServicesRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/approach': typeof ApproachRoute
+  '/business-registration': typeof BusinessRegistrationRoute
+  '/company-registration': typeof CompanyRegistrationRoute
   '/contact': typeof ContactRoute
   '/industries': typeof IndustriesRoute
   '/privacy': typeof PrivacyRoute
+  '/registrations': typeof RegistrationsRoute
   '/services': typeof ServicesRoute
 }
 export interface FileRoutesById {
@@ -76,9 +100,12 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/approach': typeof ApproachRoute
+  '/business-registration': typeof BusinessRegistrationRoute
+  '/company-registration': typeof CompanyRegistrationRoute
   '/contact': typeof ContactRoute
   '/industries': typeof IndustriesRoute
   '/privacy': typeof PrivacyRoute
+  '/registrations': typeof RegistrationsRoute
   '/services': typeof ServicesRoute
 }
 export interface FileRouteTypes {
@@ -87,27 +114,36 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/approach'
+    | '/business-registration'
+    | '/company-registration'
     | '/contact'
     | '/industries'
     | '/privacy'
+    | '/registrations'
     | '/services'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
     | '/approach'
+    | '/business-registration'
+    | '/company-registration'
     | '/contact'
     | '/industries'
     | '/privacy'
+    | '/registrations'
     | '/services'
   id:
     | '__root__'
     | '/'
     | '/about'
     | '/approach'
+    | '/business-registration'
+    | '/company-registration'
     | '/contact'
     | '/industries'
     | '/privacy'
+    | '/registrations'
     | '/services'
   fileRoutesById: FileRoutesById
 }
@@ -115,9 +151,12 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   ApproachRoute: typeof ApproachRoute
+  BusinessRegistrationRoute: typeof BusinessRegistrationRoute
+  CompanyRegistrationRoute: typeof CompanyRegistrationRoute
   ContactRoute: typeof ContactRoute
   IndustriesRoute: typeof IndustriesRoute
   PrivacyRoute: typeof PrivacyRoute
+  RegistrationsRoute: typeof RegistrationsRoute
   ServicesRoute: typeof ServicesRoute
 }
 
@@ -128,6 +167,13 @@ declare module '@tanstack/react-router' {
       path: '/services'
       fullPath: '/services'
       preLoaderRoute: typeof ServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/registrations': {
+      id: '/registrations'
+      path: '/registrations'
+      fullPath: '/registrations'
+      preLoaderRoute: typeof RegistrationsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy': {
@@ -149,6 +195,20 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/company-registration': {
+      id: '/company-registration'
+      path: '/company-registration'
+      fullPath: '/company-registration'
+      preLoaderRoute: typeof CompanyRegistrationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/business-registration': {
+      id: '/business-registration'
+      path: '/business-registration'
+      fullPath: '/business-registration'
+      preLoaderRoute: typeof BusinessRegistrationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/approach': {
@@ -179,9 +239,12 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   ApproachRoute: ApproachRoute,
+  BusinessRegistrationRoute: BusinessRegistrationRoute,
+  CompanyRegistrationRoute: CompanyRegistrationRoute,
   ContactRoute: ContactRoute,
   IndustriesRoute: IndustriesRoute,
   PrivacyRoute: PrivacyRoute,
+  RegistrationsRoute: RegistrationsRoute,
   ServicesRoute: ServicesRoute,
 }
 export const routeTree = rootRouteImport

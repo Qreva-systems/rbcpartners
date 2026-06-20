@@ -48,10 +48,10 @@ function Home() {
           </p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <Link
-              to="/contact"
+              to="/registrations"
               className="inline-flex items-center gap-2 rounded-sm bg-navy px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-navy-deep"
             >
-              Schedule a Consultation <ArrowRight size={16} />
+              Start Registration <ArrowRight size={16} />
             </Link>
             <Link
               to="/services"

@@ -3,12 +3,12 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 // import logo from "@/assets/RBC.png";
 import logo from "@/assets/rbc-logo.png";
-
 const nav = [
   { to: "/about", label: "About" },
   { to: "/services", label: "Services" },
   { to: "/approach", label: "Approach" },
   { to: "/industries", label: "Industries" },
+  { to: "/registrations", label: "Registrations" },
   { to: "/contact", label: "Contact" },
 ] as const;
 
@@ -36,10 +36,10 @@ export function SiteHeader() {
         </nav>
 
         <Link
-          to="/contact"
+          to="/registrations"
           className="hidden rounded-sm bg-navy px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-navy-deep md:inline-flex"
         >
-          Schedule a Consultation
+          Start Registration
         </Link>
 
         <button
@@ -65,11 +65,11 @@ export function SiteHeader() {
               </Link>
             ))}
             <Link
-              to="/contact"
+              to="/registrations"
               onClick={() => setOpen(false)}
               className="mt-2 rounded-sm bg-navy px-4 py-2.5 text-center text-sm font-medium text-primary-foreground"
             >
-              Schedule a Consultation
+              Start Registration
             </Link>
           </nav>
         </div>

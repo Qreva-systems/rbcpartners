@@ -16,10 +16,10 @@ export function CtaBand() {
         </p>
         <div className="mt-9 flex flex-wrap justify-center gap-3">
           <Link
-            to="/contact"
+            to="/registrations"
             className="rounded-sm bg-gold px-7 py-3 text-sm font-medium text-navy transition-colors hover:bg-gold-soft"
           >
-            Book a Consultation
+            Start Registration
           </Link>
           <Link
             to="/contact"
